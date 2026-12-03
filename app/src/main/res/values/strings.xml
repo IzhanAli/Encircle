@@ -1,0 +1,109 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">Encircle Search</string>
+
+    <!-- Home -->
+
+    <string name="setup_title">Finish setup</string>
+    <string name="setup_progress" tools:ignore="PluralsCandidate">%1$d of %2$d done</string>
+    <string name="step_assistant_title">Set as your assistant</string>
+    <string name="step_assistant_body">In Settings, choose Encircle Search as the digital assistant app.</string>
+    <string name="step_screen_title">Turn on screen access</string>
+    <string name="step_screen_body">On the same page, turn on “Use screenshot” and “Use text from screen”. Then tap Try it to check.</string>
+    <string name="step_done">Done</string>
+    <string name="action_open_settings">Open Settings</string>
+    <string name="action_try">Try it</string>
+    <string name="action_cant_find">Can’t find it?</string>
+
+    <string name="ready_title">Ready to search</string>
+    <string name="ready_body">Swipe up from a bottom corner, or long-press Home.</string>
+
+    <string name="lens_missing_title">Get the Google app</string>
+    <string name="lens_missing_body">Lens comes with the Google app. Until you install it, you’ll choose an app each time.</string>
+
+    <string name="prefs_label">Preferences</string>
+    <string name="mode_title">Capture style</string>
+    <string name="mode_instant">Instant</string>
+    <string name="mode_circle">Circle</string>
+
+
+    <string name="row_assistant_title">Assistant settings</string>
+    <string name="row_assistant_body">Change your digital assistant app</string>
+    <string name="row_help_title">Setup help</string>
+    <string name="row_help_body">Where the setting is on your phone</string>
+
+    <string name="snackbar_not_set">Didn’t see Encircle Search? Get help for your phone.</string>
+    <string name="snackbar_open_guide">Help</string>
+
+    <!-- Setup guide -->
+    <string name="help_title">Setup guide</string>
+    <string name="help_back">Back</string>
+    <string name="help_heading">Can’t find Encircle Search?</string>
+    <string name="help_subtitle">The assistant setting moves around between phones. Here’s where to look.</string>
+
+    <string name="help_brand_overline">On your %1$s</string>
+    <string name="help_brand_title">Settings path</string>
+
+    <string name="help_search_overline">Any phone</string>
+    <string name="help_search_title">Search Settings</string>
+    <string name="help_search_body">Search Settings for “assist”, open the assistant result, then choose Encircle Search.</string>
+
+    <string name="help_screenshot_overline">Then</string>
+    <string name="help_screenshot_body">On the same page, turn on “Use screenshot” and “Use text from screen”.</string>
+    <string name="help_invoke_overline">Using it</string>
+    <string name="help_invoke_title">Open it anywhere</string>
+
+    <string name="help_others_overline">Other phones</string>
+
+    <string name="help_adb_overline">Advanced</string>
+    <string name="help_adb_title">Set it from a computer</string>
+    <string name="help_adb_body">If the setting is hidden, turn on USB debugging, connect a computer with ADB and run:</string>
+    <string name="help_adb_screenshot">If the screen access switches are missing, also run:</string>
+    <string name="help_adb_undo">This is the same as choosing it in Settings. To undo, pick another assistant there.</string>
+    <string name="help_adb_expanded">Expanded</string>
+    <string name="help_adb_collapsed">Collapsed</string>
+    <string name="help_adb_copy">Copy command</string>
+    <string name="help_adb_copied">Copied</string>
+    <string name="help_adb_clip_label">ADB command</string>
+
+    <string name="help_footnote">If neither works, your phone only allows its built-in assistant.</string>
+
+    <!-- Per-brand paths (these move between versions, so the guide says “usually”) -->
+    <string name="brand_pixel">Pixel</string>
+    <string name="path_pixel">Settings → Apps → Default apps → Digital assistant app → Default digital assistant app</string>
+    <string name="key_pixel">Power button: Settings → System → Gestures → Press &amp; hold power button → Digital assistant</string>
+
+    <string name="brand_samsung">Samsung</string>
+    <string name="path_samsung">Settings → Apps → Choose default apps → Digital assistant app → Device assistance app</string>
+    <string name="key_samsung">Side button: Settings → Advanced features → Side button. If it can’t open the assistant, use the corner swipe.</string>
+
+    <string name="brand_xiaomi">Xiaomi, Redmi, POCO</string>
+    <string name="path_xiaomi">Settings → Apps → Manage apps → Default apps → Assist &amp; voice input → Assist app</string>
+    <string name="key_xiaomi">Power button: Settings → Additional settings → Gesture shortcuts (options vary by version)</string>
+
+    <string name="brand_coloros">OnePlus, OPPO, realme</string>
+    <string name="path_coloros">Settings → Apps → Default apps → Digital assistant app</string>
+    <string name="key_coloros">Power button: Settings → Additional settings → Power button → Press and hold → Voice assistant</string>
+
+    <string name="brand_motorola">Motorola</string>
+    <string name="path_motorola">Settings → Apps → Default apps → Digital assistant app</string>
+
+    <string name="brand_vivo">vivo, iQOO</string>
+    <string name="path_vivo">Settings → Apps → Default apps → Assist &amp; voice input</string>
+
+    <string name="brand_nothing">Nothing</string>
+    <string name="path_nothing">Settings → Apps → Default apps → Digital assistant app</string>
+
+    <!-- Capture overlay -->
+    <string name="session_hint">Circle what you want to search</string>
+    <string name="session_whole_screen">Whole screen</string>
+    <string name="session_close">Close</string>
+    <string name="capture_off_title">Couldn’t capture this screen</string>
+    <string name="capture_off_body">Turn on “Use screenshot” for your assistant. Some apps also block capture.</string>
+    <string name="capture_off_action">Open Settings</string>
+
+    <string name="toast_capture_timeout">Couldn’t get the screen. Try again.</string>
+    <string name="toast_capture_failed">Capture failed. Try again.</string>
+    <string name="toast_no_target">No app here can search images.</string>
+    <string name="toast_not_assistant">Set Encircle Search as your assistant first.</string>
+    <string name="chooser_title">Search screen with</string>
+</resources>

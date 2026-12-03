@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Encircle Search</title>
+<meta name="description" content="Circle anything on your screen and search it with Google Lens.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wdth,wght@8..144,25..151,100..1000&display=swap" rel="stylesheet">
+<style>
+  :root { --bg: #FFFFFF; --ink: #16181C; --muted: #5F636B; --accent: #2F5F9E; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #101215; --ink: #E9EBEF; --muted: #A2A7B0; --accent: #A9C8F6; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: grid; place-items: center;
+    background: var(--bg); color: var(--ink);
+    font-family: "Roboto Flex", ui-sans-serif, sans-serif;
+    font-variation-settings: "opsz" 14; font-size: 17px; line-height: 1.6;
+  }
+  main { max-width: 560px; padding: 48px 20px; }
+  h1 {
+    margin: 0 0 12px; font-size: clamp(44px, 11vw, 72px); line-height: 1;
+    font-weight: 690; font-variation-settings: "opsz" 96, "wdth" 106; letter-spacing: -.02em;
+  }
+  h1 span { color: var(--accent); }
+  p { color: var(--muted); margin: 0 0 28px; }
+  nav { display: flex; flex-wrap: wrap; gap: 12px; }
+  a {
+    display: inline-block; padding: 12px 22px; border-radius: 999px;
+    border: 1.5px solid var(--accent); color: var(--accent);
+    font-weight: 600; text-decoration: none; transition: background .2s, color .2s;
+  }
+  a:hover, a:focus-visible { background: var(--accent); color: var(--bg); }
+</style>
+</head>
+<body>
+<main>
+  <h1><span>Circle</span> it.<br>Search it.</h1>
+  <p>Encircle Search lets you draw around anything on your Android screen and look it up with Google Lens.</p>
+  <nav>
+    <a href="privacy/">Privacy Policy</a>
+    <a href="mailto:idappshelp@gmail.com">Contact</a>
+  </nav>
+</main>
+</body>
+</html>

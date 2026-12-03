@@ -1,0 +1,62 @@
+<resources>
+
+    <!--
+        Material 3 Expressive (MDC 1.14) with DynamicColors applied by LensSearchApp: Android 12+ uses wallpaper
+        colors; elsewhere this blue (primary) / red (secondary) / yellow (tertiary) palette. The Compose screens
+        read their colors from this theme (LensTheme), so the overlay, illustrations and screens always match.
+    -->
+    <style name="Base.Theme.LensSearch" parent="Theme.Material3Expressive.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/ls_primary</item>
+        <item name="colorOnPrimary">@color/ls_on_primary</item>
+        <item name="colorPrimaryContainer">@color/ls_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/ls_on_primary_container</item>
+        <item name="colorSecondary">@color/ls_secondary</item>
+        <item name="colorOnSecondary">@color/ls_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/ls_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/ls_on_secondary_container</item>
+        <item name="colorTertiary">@color/ls_tertiary</item>
+        <item name="colorOnTertiary">@color/ls_on_tertiary</item>
+        <item name="colorTertiaryContainer">@color/ls_tertiary_container</item>
+        <item name="colorOnTertiaryContainer">@color/ls_on_tertiary_container</item>
+        <item name="android:colorBackground">@color/ls_surface</item>
+        <item name="colorOnBackground">@color/ls_on_surface</item>
+        <item name="colorSurface">@color/ls_surface</item>
+        <item name="colorOnSurface">@color/ls_on_surface</item>
+        <item name="colorSurfaceVariant">@color/ls_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/ls_on_surface_variant</item>
+        <item name="colorOutline">@color/ls_outline</item>
+        <item name="colorOutlineVariant">@color/ls_outline_variant</item>
+        <item name="colorSurfaceContainerLowest">@color/ls_surface_container_lowest</item>
+        <item name="colorSurfaceContainerLow">@color/ls_surface_container_low</item>
+        <item name="colorSurfaceContainer">@color/ls_surface_container</item>
+        <item name="colorSurfaceContainerHigh">@color/ls_surface_container_high</item>
+        <item name="colorSurfaceContainerHighest">@color/ls_surface_container_highest</item>
+
+        <!-- Edge-to-edge on every API level, not just 35+ -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">?attr/isLightTheme</item>
+        <item name="android:windowLightNavigationBar">?attr/isLightTheme</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+
+    <style name="Theme.LensSearch" parent="Base.Theme.LensSearch" />
+
+    <!--
+        Window theme for the assist session overlay. It must be fully transparent and
+        appear without animation so a frozen screenshot lines up exactly with the screen.
+    -->
+    <style name="Theme.LensSearch.Session" parent="Theme.LensSearch">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="windowNoTitle">true</item>
+        <item name="windowActionBar">false</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <!-- Bar contrast scrims are disabled in code (LensSession) since they need API 29. -->
+    </style>
+
+</resources>

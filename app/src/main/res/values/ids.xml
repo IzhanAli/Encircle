@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- TextView tag: the font weight its style asked for, kept across AppFonts swaps -->
+    <item name="font_weight" type="id" />
+    <!-- TextView tag: the (typeface, axes) pair AppFonts last applied -->
+    <item name="font_applied" type="id" />
+    <!-- TextView tag: present means AppFonts leaves this view's font alone (e.g. code) -->
+    <item name="font_keep" type="id" />
+</resources>
