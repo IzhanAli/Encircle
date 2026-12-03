@@ -17,4 +17,4 @@ local.properties
 *.jks
 *.keystore
 keystore.properties
-store-listing/source/*.html
+store-listing/
