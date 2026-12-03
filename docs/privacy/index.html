@@ -14,7 +14,6 @@
     --ink: #16181C;
     --muted: #5F636B;
     --accent: #2F5F9E;
-    --soft: #EEF3FA;
     --line: #E3E6EB;
   }
   @media (prefers-color-scheme: dark) {
@@ -23,7 +22,6 @@
       --ink: #E9EBEF;
       --muted: #A2A7B0;
       --accent: #A9C8F6;
-      --soft: #1A2230;
       --line: #262A31;
     }
   }
@@ -53,22 +51,7 @@
     font-variation-settings: "opsz" 96, "wdth" 106;
     letter-spacing: -.02em;
   }
-  .date { color: var(--muted); margin: 0 0 40px; font-size: 15px; }
-  .summary {
-    background: var(--soft);
-    border-radius: 28px;
-    padding: 24px 26px;
-    margin: 0 0 48px;
-  }
-  .summary p { margin: 0; }
-  .summary ul { margin: 14px 0 0; padding: 0; list-style: none; }
-  .summary li { padding-left: 28px; position: relative; margin: 6px 0; }
-  .summary li::before {
-    content: ""; position: absolute; left: 4px; top: .55em;
-    width: 12px; height: 8px;
-    border-left: 2.5px solid var(--accent); border-bottom: 2.5px solid var(--accent);
-    transform: rotate(-45deg);
-  }
+  .date { color: var(--muted); margin: 0 0 8px; font-size: 15px; }
   h2 {
     font-size: 24px; line-height: 1.2; margin: 44px 0 10px;
     font-weight: 660; font-variation-settings: "opsz" 36, "wdth" 104;
@@ -96,15 +79,6 @@
 
   <h1>Privacy Policy</h1>
   <p class="date">Effective December 3, 2026</p>
-
-  <section class="summary">
-    <p><strong>Encircle Search collects nothing.</strong> It has no account, no internet access and no device permissions.</p>
-    <ul>
-      <li>Your screen is captured only when you open the app with the assistant gesture.</li>
-      <li>The capture stays in memory and goes only to Google Lens on your phone.</li>
-      <li>Nothing is saved, uploaded, tracked or shared by the app.</li>
-    </ul>
-  </section>
 
   <h2>What the app captures</h2>
   <p>Encircle Search works as your phone's digital assistant app. When you open it, for example by swiping up from a bottom corner or long-pressing Home, Android gives it a screenshot of what is on your screen. If "Use screenshot" is turned off in your phone's assistant settings, Android does not provide one.</p>
